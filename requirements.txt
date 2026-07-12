@@ -1,9 +1,10 @@
 Flask
+gunicorn
 Werkzeug
 ultralytics
 torch
 torchvision
-opencv-python
+opencv-python-headless
 numpy
 matplotlib
 Pillow
