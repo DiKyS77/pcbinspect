@@ -1,0 +1,10 @@
+Flask
+Werkzeug
+ultralytics
+torch
+torchvision
+opencv-python
+numpy
+matplotlib
+Pillow
+mysql-connector-python
